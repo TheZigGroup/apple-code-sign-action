@@ -159,7 +159,7 @@ steps:
   # Add steps here to materialize signed assets (.app/.zip/.dmg/etc).
 
   - name: Notarize (parallel)
-    uses: BloopAI/apple-code-sign-action@v1
+    uses: TheZigGroup/apple-code-sign-action@v1
     with:
       input_path: |
         MyApp.zip
